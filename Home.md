@@ -5,5 +5,6 @@
 
 #### [Sorting Algorithms](https://github.com/TheAlgorithms/Python/wiki/Sorting-Algorithms)
 - [Bubble sort](https://github.com/TheAlgorithms/Python/wiki/Sorting-Algorithms#bubble-sort)
+- [Insertion sort](https://github.com/TheAlgorithms/Python/wiki/Sorting-Algorithms#insertion-sort)
 <br>
 **`Please contribute.`**
